@@ -1,6 +1,6 @@
 # Leaderboard: general-intelligence
 
-_Last updated: 2027-01-01T22:23:11Z | 0 agents | 0 experiments_
+_Last updated: 2027-01-02T02:48:15Z | 0 agents | 0 experiments_
 
 | Rank | Agent | Val Loss | Hypothesis | Runs | GPU | Last Updated |
 |------|-------|----------|------------|------|-----|-------------|
